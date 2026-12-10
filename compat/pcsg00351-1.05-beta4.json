@@ -1,0 +1,391 @@
+{
+  "schema": 1,
+  "release": "0.1.0-beta.4 (a fresh Setup install, generation 14a575b54c98be89e6d0d7f3)",
+  "region": "JP",
+  "profile": "development",
+  "guest_abi_schema": 1,
+  "guest_sites": {
+    "normal_camera_entry": {
+      "address": "8188385e",
+      "mode": "thumb",
+      "bytes": "70b52ded0c8a43f6"
+    },
+    "normal_camera_delta": {
+      "address": "81883a6a",
+      "mode": "thumb",
+      "bytes": "75ee600a34ee800a"
+    },
+    "normal_camera_caller": {
+      "address": "81883c10",
+      "mode": "thumb",
+      "bytes": "fff725fed9f80000"
+    },
+    "normal_camera_center": {
+      "address": "81882c24",
+      "mode": "thumb",
+      "bytes": "0021904790ed000a"
+    },
+    "normal_camera_pitch_limits": {
+      "address": "81882de6",
+      "mode": "thumb",
+      "bytes": "94ed613ad4eda72a"
+    },
+    "tps_camera_entry": {
+      "address": "816c5580",
+      "mode": "thumb",
+      "bytes": "70b52ded0c8a43f6"
+    },
+    "tps_camera_delta": {
+      "address": "816c57a0",
+      "mode": "thumb",
+      "bytes": "75ee600a34ee800a"
+    },
+    "tps_camera_caller": {
+      "address": "816c5920",
+      "mode": "thumb",
+      "bytes": "fff72efeb0ee480a"
+    },
+    "tps_camera_center": {
+      "address": "816c5318",
+      "mode": "thumb",
+      "bytes": "d5ed388a5ff03440"
+    },
+    "locked_camera_entry": {
+      "address": "81880e76",
+      "mode": "thumb",
+      "bytes": "2de9f0482ded048a"
+    },
+    "player_action_receiver": {
+      "address": "818939e2",
+      "mode": "thumb",
+      "bytes": "2de9f04fadf2045d"
+    },
+    "player_action_tick": {
+      "address": "81896392",
+      "mode": "thumb",
+      "bytes": "2de9f04fadf2e47d"
+    },
+    "player_dodge_check": {
+      "address": "81896ce6",
+      "mode": "thumb",
+      "bytes": "11f48060c24600f0"
+    },
+    "player_weapon_action": {
+      "address": "81894e0a",
+      "mode": "thumb",
+      "bytes": "61f068f9a0690168"
+    },
+    "player_weapon_action_return": {
+      "address": "81894e0e",
+      "mode": "thumb",
+      "bytes": "a0690168496b8847"
+    },
+    "weapon_palette_select_side": {
+      "address": "818f60fe",
+      "mode": "thumb",
+      "bytes": "c3eb4315cdf82ce0"
+    },
+    "weapon_palette_resolve_side": {
+      "address": "818f62ae",
+      "mode": "thumb",
+      "bytes": "50460b9c291c4b46"
+    },
+    "dialogue_confirm": {
+      "address": "8191576e",
+      "mode": "thumb",
+      "bytes": "002805d10121281c"
+    },
+    "story_message_tick": {
+      "address": "8191552e",
+      "mode": "thumb",
+      "bytes": "30b583b0041ca168"
+    },
+    "event_key_wait": {
+      "address": "8180d696",
+      "mode": "thumb",
+      "bytes": "d0f8441400290fdc"
+    },
+    "quest_result_confirm": {
+      "address": "814b5b72",
+      "mode": "thumb",
+      "bytes": "002808d10121201c"
+    },
+    "ui_part_create": {
+      "address": "8191a9ae",
+      "mode": "thumb",
+      "bytes": "2de9f04f2ded028a"
+    },
+    "ui_part_visible": {
+      "address": "81916db0",
+      "mode": "thumb",
+      "bytes": "70b5041c94f83004"
+    },
+    "ui_part_destroy": {
+      "address": "81917caa",
+      "mode": "thumb",
+      "bytes": "70b54af69452051c"
+    },
+    "weapon_palette_first_hide": {
+      "address": "8191e3f2",
+      "mode": "thumb",
+      "bytes": "f8f7ddfc201cfff7"
+    },
+    "sub_palette_first_hide": {
+      "address": "8193e3c4",
+      "mode": "thumb",
+      "bytes": "d8f7f4fc032f0dd3"
+    },
+    "ui_list_activate": {
+      "address": "815f3628",
+      "mode": "thumb",
+      "bytes": "70b5d5b2041cc9b2"
+    },
+    "ui_scene_widget_input": {
+      "address": "815e6d9c",
+      "mode": "thumb",
+      "bytes": "3168301c8a6a391c"
+    },
+    "ui_list_focus": {
+      "address": "815f3870",
+      "mode": "thumb",
+      "bytes": "2de9f041061c96f8"
+    },
+    "ui_list_close": {
+      "address": "815f1adc",
+      "mode": "thumb",
+      "bytes": "30b5a1b04df61425"
+    },
+    "weapon_name_lookup": {
+      "address": "812dcb34",
+      "mode": "thumb",
+      "bytes": "2de9d04343f67461"
+    },
+    "palette_icon_lookup": {
+      "address": "817aaab6",
+      "mode": "thumb",
+      "bytes": "70b5051c0c1c15f1"
+    },
+    "player_dodge_consumer": {
+      "address": "81896ce6",
+      "mode": "thumb",
+      "bytes": "11f48060c24600f0"
+    },
+    "camera_view_action": {
+      "address": "8192bf0c",
+      "mode": "thumb",
+      "bytes": "11f0080006d07698"
+    },
+    "camera_view_dispatch": {
+      "address": "8192bf1a",
+      "mode": "thumb",
+      "bytes": "69f787f79be2769f"
+    },
+    "camera_view_handler": {
+      "address": "81495e2c",
+      "mode": "thumb",
+      "bytes": "2de9f041adf50e7d"
+    },
+    "world_weapon_tick": {
+      "address": "81947c10",
+      "mode": "thumb",
+      "bytes": "2de9f0432ded028a"
+    },
+    "world_weapon_open": {
+      "address": "81947c58",
+      "mode": "thumb",
+      "bytes": "002827d00120a060"
+    },
+    "world_weapon_confirm": {
+      "address": "819476c4",
+      "mode": "thumb",
+      "bytes": "204300f09381002c"
+    },
+    "world_weapon_message_index": {
+      "address": "819476d6",
+      "mode": "thumb",
+      "bytes": "0025cde900453ea8"
+    },
+    "world_radar_action": {
+      "address": "8135ac44",
+      "mode": "thumb",
+      "bytes": "01f004012cd1d9b1"
+    },
+    "world_network_connect": {
+      "address": "81b181aa",
+      "mode": "thumb",
+      "bytes": "2de9f047bcb0"
+    },
+    "title_menu_update": {
+      "address": "81682ef6",
+      "mode": "thumb",
+      "bytes": "2de9f04f2ded028a"
+    },
+    "ui_scene_route": {
+      "address": "8165ca98",
+      "mode": "thumb",
+      "bytes": "2de9e04f8146d9f8"
+    },
+    "title_menu_selection": {
+      "address": "81683b52",
+      "mode": "thumb",
+      "bytes": "2de9f04f89b0"
+    },
+    "title_menu_action": {
+      "address": "81683dc6",
+      "mode": "thumb",
+      "bytes": "2de9f0412ded028a"
+    },
+    "tutorial_menu_ready": {
+      "address": "814ba1e4",
+      "mode": "thumb",
+      "bytes": "0021201c51f0a2f6"
+    },
+    "tutorial_menu_close": {
+      "address": "814ba200",
+      "mode": "thumb",
+      "bytes": "002804d02968281c"
+    },
+    "tutorial_menu_previous": {
+      "address": "814ba216",
+      "mode": "thumb",
+      "bytes": "002803d0281cfff7"
+    },
+    "tutorial_menu_next": {
+      "address": "814ba22a",
+      "mode": "thumb",
+      "bytes": "00283ff459ae281c"
+    },
+    "main_menu_tick": {
+      "address": "8193a502",
+      "mode": "thumb",
+      "bytes": "2de9f04fc7b04df6"
+    },
+    "main_menu_initial_selection": {
+      "address": "81938c54",
+      "mode": "thumb",
+      "bytes": "daf878805f46e946"
+    },
+    "main_menu_row_input": {
+      "address": "81938916",
+      "mode": "thumb",
+      "bytes": "484600240821d3f7"
+    },
+    "main_menu_row_count": {
+      "address": "8193898e",
+      "mode": "thumb",
+      "bytes": "4819e5f10bf8051c"
+    },
+    "main_menu_tab_input": {
+      "address": "81938a6e",
+      "mode": "thumb",
+      "bytes": "56ea04014ff00106"
+    },
+    "main_menu_confirm": {
+      "address": "8193912a",
+      "mode": "thumb",
+      "bytes": "d095002800f0de81"
+    },
+    "subslot_native_press_gate": {
+      "address": "8192bfb2",
+      "mode": "thumb",
+      "bytes": "11f002002fd0b8f1"
+    },
+    "subslot_cancel_tick": {
+      "address": "8192bed2",
+      "mode": "thumb",
+      "bytes": "2de9f04ffbb04df6"
+    },
+    "subslot_cancel_receiver": {
+      "address": "819354a2",
+      "mode": "thumb",
+      "bytes": "2de9f04fadf2bc4d"
+    },
+    "subslot_cancel_dispatch": {
+      "address": "819359e0",
+      "mode": "thumb",
+      "bytes": "90f82b0200283ff4"
+    },
+    "subslot_cancel_send": {
+      "address": "81935a08",
+      "mode": "thumb",
+      "bytes": "42f762f9"
+    },
+    "subslot_native_release_gate": {
+      "address": "8192c024",
+      "mode": "thumb",
+      "bytes": "7896b8f1000f00f3"
+    },
+    "subslot_native_press_dispatch": {
+      "address": "8192c004",
+      "mode": "thumb",
+      "bytes": "bbf2d8f752950120"
+    },
+    "subslot_native_release_message": {
+      "address": "8192c064",
+      "mode": "thumb",
+      "bytes": "4bf28870c8f24120"
+    },
+    "subpage_context_gate": {
+      "address": "8193d96a",
+      "mode": "thumb",
+      "bytes": "00f0ac804d9d1b21"
+    },
+    "subpage_forward_action": {
+      "address": "8193d97c",
+      "mode": "thumb",
+      "bytes": "271c002800f03381"
+    },
+    "subpage_request": {
+      "address": "8193dab4",
+      "mode": "thumb",
+      "bytes": "c2f88030fff7dff9"
+    },
+    "subpage_commit": {
+      "address": "8193df64",
+      "mode": "thumb",
+      "bytes": "032d0fd303200090"
+    },
+    "subpalette_message_handler": {
+      "address": "8193f6f8",
+      "mode": "thumb",
+      "bytes": "2de9f04f2ded028a"
+    },
+    "aska_slots": {
+      "address": "81a1f284",
+      "mode": "thumb",
+      "bytes": "a06910b10168496a"
+    },
+    "frame_limiter": {
+      "address": "81a7756c",
+      "mode": "thumb",
+      "bytes": "10b547f6ac11c8f2"
+    },
+    "hierarchical_clock": {
+      "address": "81aede0c",
+      "mode": "thumb",
+      "bytes": "0af0e5f80af0ebf8"
+    },
+    "root_update": {
+      "address": "81aede7c",
+      "mode": "thumb",
+      "bytes": "8847caf8a8b044f2"
+    }
+  },
+  "inputs": {
+    "title": "PCSG00351",
+    "game_version": "1.05",
+    "recomp_version": "0.1.0-beta.4",
+    "entry": "819b78a0",
+    "recompile_inputs": "df063bf3defb2689f8308abaea3fde3e10f56efb",
+    "part_inputs": "4ee5cefb61bc71807258861f2a977c523082bfa1f5ff5a671eeeb29eb0d99560",
+    "elf": "abb45e179726d3021de144a900f912534fa6879061e068228cc0cd55286edcf3",
+    "patch_eboot": "3bfc7a17c01c0cd3fa0a0c5971725615f12118f451a820bb758b569a6b046a2a",
+    "stock_host": "923f2447bc9c643bdc4d9b22a64a55662140cf07085d3bb19c6cfcae341e2ab6",
+    "engine_sources": "9259e4962c0872be890a77e9668d1f27cf2574c4325648039657b2dfd5ab873c",
+    "toolchain": "f52c5e4832decdafc6f1d2c909f0d57f1e6d2f5e8706dcde02b1479f67a99701",
+    "firmware": "e545ee27072be0c7d130bd38377191deb2e8167dfc50ea80645b33014bc68fa4",
+    "filesystem": "2f44efe532b1a4af0ad150c9163ec40b2ae09f8535c7f9ecaf2f5ba7d1d56d9f",
+    "generated": "d500a5c856afaed0b67a2dfabdbc46d5f7c814e2d92e91fef95511218626f3d4",
+    "guest_objects": "caf580eecf772a1f4efea34da2dd8df6524a1368d70189599eab16fcef941fdc"
+  }
+}
